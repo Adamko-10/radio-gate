@@ -1,5 +1,7 @@
 # Radio Gate
 
+💬 Join my Discord server for leaks and news about my mods: https://discord.gg/9QCUsCKyFf
+
 Live radio only, with one-time operator approval per station, for **Project Radio** (NeoForge 1.21.1, MIT licensed).
 
 Project Radio lets every player play any URL, and every player's game then opens that link. Radio Gate puts the server in charge:
